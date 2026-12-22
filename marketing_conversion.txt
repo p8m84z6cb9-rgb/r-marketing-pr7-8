@@ -1,0 +1,13 @@
+# Автор: Гулієва Наргіз, група УМ-з31
+# Розрахунок конверсії рекламних каналів.
+# Дані умовні, навчальний приклад.
+
+channel <- c("Google", "Instagram", "Email")
+visits <- c(1000, 800, 600)
+orders <- c(40, 40, 36)
+conversion <- round(100 * orders / visits, 2)
+
+results <- data.frame(channel, visits, orders, conversion)
+print(results)
+best <- results$channel[which.max(results$conversion)]
+cat("Best channel:", best, "\n")
